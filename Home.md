@@ -1,0 +1,1 @@
+The configuration of AltN8 is meant to allow for relatively complex mappings to be built up.  For this reason it is based upon Regular Expression syntax.  However for common cases it's easiest to modify an example, so for that reason here are some basic recipes, I hope once you've tried these it will be easy for you to tune the plugin to meet your specific needs.
