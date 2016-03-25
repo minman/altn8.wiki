@@ -1,6 +1,12 @@
 ### since build 129.161 ###
 <sup>IDEA 12.1</sup>
 
+### 2.2.0 ###
+<sup>2016-03-25</sup>
+
+  * [#18](../issues/18) Unable to edit regular expressions in IntelliJ 2016.1
+  * [#17](../issues/17) Enable this plugin to work with all known file types (ex: Kotlin sources)
+
 ### 2.1.2 ###
 <sup>2015-03-30</sup>
 
